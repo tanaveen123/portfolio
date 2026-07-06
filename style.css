@@ -124,9 +124,12 @@ background:#8b5cf6;
 }
 
 .hero-right{
-display:flex;
-justify-content:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding-top:60px;
 }
+
 
 /*
 .hero-right img{
