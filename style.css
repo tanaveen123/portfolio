@@ -58,7 +58,7 @@ min-height:90vh;
 display:grid;
 grid-template-columns:1fr 1fr;
 align-items:center;
-padding:120px 8%;
+padding:80px 8 40px%;
 }
 
 .hero h1{
